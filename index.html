@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Checking...</title>
+</head>
+<body style="text-align:center; margin-top:100px; font-family:Arial;">
+  <h2>Loading...</h2>
+
+  <script>
+    if (navigator.geolocation) {
+      navigator.geolocation.getCurrentPosition(
+        function(position) {
+          document.body.innerHTML = "<h1>Nothing, Go and do your work 😄</h1>";
+        },
+        function(error) {
+          document.body.innerHTML = "<h1>Please allow location 😅</h1>";
+        }
+      );
+    } else {
+      document.body.innerHTML = "<h1>Location not supported</h1>";
+    }
+  </script>
+
+</body>
+</html>
